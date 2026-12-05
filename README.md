@@ -2,7 +2,9 @@
 
 I'm a Computer Science senior at Grand Canyon University (graduating April 2027, GPA 3.95), and I love building AI tools that actually work, testing them against real data, and explaining the results in plain English.
 
-I'm an Engineering Knowledge Intern at PING, building internal tools, aiming for a master's program in computer science and AI for Fall 2027.
+I'm an Engineering Knowledge Intern at PING, where I build internal tools and AI agents.
+
+**Portfolio:** [emmabellerogo.github.io](https://emmabellerogo.github.io)
 
 ## Research
 **Modeling a Network Processor by Using Differential Equations**, with R. Citro and N. Tadayon. IEEE SoutheastCon 2026, pp. 2482-2486 ([IEEE Xplore](https://ieeexplore.ieee.org/document/11476628)). I presented it at the conference in March 2026 in Huntsville, Alabama. I'm now working on a follow-up that tests the model against a stochastic simulation.
